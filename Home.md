@@ -1,3 +1,3 @@
 ## Welcome to the ArmorableSkeletonHorses wiki!
 
-This Wiki provides useful information regarding [common issues and fixes.](https://github.com/VipCoder8/ArmorableSkeletonHorses/wiki/Common-issues-and-fixes.)(for now).
+This Wiki provides useful information regarding [common issues and fixes](https://github.com/VipCoder8/ArmorableSkeletonHorses/wiki/Common-issues-and-fixes.)(for now).
